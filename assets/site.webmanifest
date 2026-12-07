@@ -1,0 +1,14 @@
+{
+  "name": "Happy Ravioli",
+  "short_name": "Happy Ravioli",
+  "description": "Le ravioli qui a le sourire. Maison fondée ce matin.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fbf3e2",
+  "theme_color": "#c4352b",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
